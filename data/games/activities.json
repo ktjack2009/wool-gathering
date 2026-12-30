@@ -418,6 +418,63 @@
     "status": "active"
   },
   {
+    "id": "epic-game-store-the-survivali-d39db574cb",
+    "title": "[Epic Game Store] The Survivalists（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/the-survivalists/info/",
+    "claim_url": "https://isthereanydeal.com/game/the-survivalists/info/",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-06",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: The Survivalists",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-two-skateboar-7a37916629",
+    "title": "[Epic Game Store] Two Skateboards Driving Simulator（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/two-skateboards-driving-simulator/info/",
+    "claim_url": "https://isthereanydeal.com/game/two-skateboards-driving-simulator/info/",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-06",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Two Skateboards Driving Simulator",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-glory-hunters-a3bfb1defb",
+    "title": "[itch.io] Glory Hunters（限免）",
+    "category": "games",
+    "source_url": "https://2think.itch.io/glory-hunters",
+    "claim_url": "https://2think.itch.io/glory-hunters",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Glory Hunters",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "status": "active"
+  },
+  {
     "id": "epic-2-c44c4e8654",
     "title": "Epic 免费游戏: 《幽灵行者 2》",
     "category": "games",
