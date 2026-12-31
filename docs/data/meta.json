@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T02:06:54.837819+08:00",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T02:16:03.960184+08:00",
+  "today": "2027-01-01",
   "repository": "ktjack2009/wool-gathering",
-  "total": 204,
+  "total": 194,
   "by_category": {
     "ai": {
-      "total": 56,
-      "active": 56,
+      "total": 44,
+      "active": 44,
       "upcoming": 0,
       "ended": 0
     },
@@ -17,14 +17,14 @@
       "ended": 0
     },
     "drive": {
-      "total": 17,
-      "active": 17,
+      "total": 20,
+      "active": 20,
       "upcoming": 0,
       "ended": 0
     },
     "games": {
-      "total": 42,
-      "active": 42,
+      "total": 41,
+      "active": 41,
       "upcoming": 0,
       "ended": 0
     },
