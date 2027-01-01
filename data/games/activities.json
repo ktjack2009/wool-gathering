@@ -190,6 +190,22 @@
     "status": "active"
   },
   {
+    "id": "steam-free-company-demo-c785a079c0",
+    "title": "Steam 免费周末: Free Company Demo",
+    "category": "games",
+    "source_url": "https://store.steampowered.com/app/5978980",
+    "claim_url": "https://store.steampowered.com/app/5978980",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-04",
+    "value": "",
+    "requirements": [],
+    "description": "Steam Store | 分类: 即将推出",
+    "tags": [],
+    "discovered_at": "2027-01-01T21:54:57.640874+08:00",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
     "id": "epic-game-store-together-afte-2893f2c7cc",
     "title": "[Epic Game Store] Together After Dark（限免）",
     "category": "games",
@@ -774,6 +790,25 @@
     ],
     "discovered_at": "2026-12-31T00:00:00.000000+08:00",
     "last_seen": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "lv-18-epic-3-7-2026-epic-15-3-19e82c7a33",
+    "title": "梧岛\n\nLv.18\nEpic压轴喜加一：《收获日3》限时7天，但只领本体就亏了\n2026年Epic圣诞15连送的压轴神秘游戏终于揭晓了——《收获日3》（PAYDAY 3） 。原价102元，现在0元入库",
+    "category": "games",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/201891379",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/201891379",
+    "start_date": "2027-01-01",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | games",
+    "tags": [
+      "小黑盒",
+      "games"
+    ],
+    "discovered_at": "2027-01-01T00:00:00.000000+08:00",
+    "last_seen": "2027-01-01",
     "status": "active"
   }
 ]
