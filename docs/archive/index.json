@@ -12199,5 +12199,138 @@
     "discovered_at": "2026-12-25",
     "last_seen": "2026-12-30",
     "status": "ended"
+  },
+  {
+    "id": "aiask-gemini-4-neon-gemini-he-4ce358a3f1",
+    "title": "[AIask]gemini-4-neon 和 gemini-helium，倍率：0.05x，限时活动",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1267777",
+    "claim_url": "https://www.v2ex.com/t/1267777",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "ended"
+  },
+  {
+    "id": "85-ip-6a4687ca47",
+    "title": "圣诞元旦 85 折优惠， 高质量独享 IP 节点订阅，全年最大优惠",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1267697",
+    "claim_url": "https://www.v2ex.com/t/1267697",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "ended"
+  },
+  {
+    "id": "epic-game-store-deathloop-e44150621b",
+    "title": "[Epic Game Store] DEATHLOOP（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/deathloop/info/",
+    "claim_url": "https://isthereanydeal.com/game/deathloop/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: DEATHLOOP",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "ended"
+  },
+  {
+    "id": "epic-game-store-the-seven-enc-dfd13b4047",
+    "title": "[Epic Game Store] the-seven-enchantments（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/the-seven-enchantments/info/",
+    "claim_url": "https://isthereanydeal.com/game/the-seven-enchantments/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: the-seven-enchantments",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "ended"
+  },
+  {
+    "id": "epic-game-store-together-afte-cd41366fe5",
+    "title": "[Epic Game Store] together-after-dark（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/together-after-dark/info/",
+    "claim_url": "https://isthereanydeal.com/game/together-after-dark/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: together-after-dark",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-27",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-insomnia-christmas-402d91d284",
+    "title": "[itch.io] Insomnia Christmas（限免）",
+    "category": "games",
+    "source_url": "https://mcryxstudios.itch.io/insomnia-christmas",
+    "claim_url": "https://mcryxstudios.itch.io/insomnia-christmas",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Insomnia Christmas",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2027-01-02",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-benboquest-69f339be17",
+    "title": "[itch.io] Benboquest（限免）",
+    "category": "games",
+    "source_url": "https://thumbtack.itch.io/benboquest",
+    "claim_url": "https://thumbtack.itch.io/benboquest",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Benboquest",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-29",
+    "status": "ended"
   }
 ]
